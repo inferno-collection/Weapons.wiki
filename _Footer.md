@@ -1,0 +1,1 @@
+[Inferno Collection Website](https://inferno-collection.com/) | [Discord](https://discord.gg/5GZ3Jzt) | [Inferno Youtube](https://www.youtube.com/c/InfernoCollection)
