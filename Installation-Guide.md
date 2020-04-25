@@ -2,6 +2,7 @@
 
 1. [Download the latest version of the resource](https://github.com/inferno-collection/Weapons/releases).
 2. Unpack the Zip Folder that was downloaded, and move the `[inferno-collection]` folder into your `[local]` resources folder.
+
     2.1 If you do not have a `[local]` folder, just move the `[inferno-collection]` folder to wherever you normally move resources.
 4. Add the following to your `server.cfg` file:
 ```
