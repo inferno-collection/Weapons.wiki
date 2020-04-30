@@ -90,7 +90,7 @@ elseif Active == 'custom' then
     if FireMode.Weapons[PedWeapon] == 0 then
         NewNUIMessage('NewMode', 'full_auto')
         PlaySoundFrontend(-1, 'Reset_Prop_Position', 'DLC_Dmod_Prop_Editor_Sounds', 0)
-        FireMode.Weapons[PedWeapon] = FireMode.Weapons[PedWeapon] + 1
+        FireMode.Weapons[PedWeapon] = 3
     elseif FireMode.Weapons[PedWeapon] >= 1 then
         NewNUIMessage('NewMode', 'safety')
         PlaySoundFrontend(-1, 'Faster_Click', 'RESPAWN_ONLINE_SOUNDSET', 1)
